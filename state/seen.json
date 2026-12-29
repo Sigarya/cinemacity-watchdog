@@ -35,6 +35,276 @@
       "film": "Duna: část třetí",
       "id": "307428",
       "soldOut": false
+    },
+    "309179": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309179",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-07T12:00:00",
+      "film": "Duna: část třetí",
+      "id": "309179",
+      "soldOut": false
+    },
+    "309180": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309180",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-07T15:10:00",
+      "film": "Duna: část třetí",
+      "id": "309180",
+      "soldOut": false
+    },
+    "309181": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309181",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-07T18:20:00",
+      "film": "Duna: část třetí",
+      "id": "309181",
+      "soldOut": false
+    },
+    "309182": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309182",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-07T21:30:00",
+      "film": "Duna: část třetí",
+      "id": "309182",
+      "soldOut": false
+    },
+    "309183": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309183",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-08T12:00:00",
+      "film": "Duna: část třetí",
+      "id": "309183",
+      "soldOut": false
+    },
+    "309184": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309184",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-08T15:10:00",
+      "film": "Duna: část třetí",
+      "id": "309184",
+      "soldOut": false
+    },
+    "309185": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309185",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-08T18:20:00",
+      "film": "Duna: část třetí",
+      "id": "309185",
+      "soldOut": false
+    },
+    "309186": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309186",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-08T21:30:00",
+      "film": "Duna: část třetí",
+      "id": "309186",
+      "soldOut": false
+    },
+    "309187": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309187",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-09T09:00:00",
+      "film": "Duna: část třetí",
+      "id": "309187",
+      "soldOut": false
+    },
+    "309188": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309188",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-09T12:20:00",
+      "film": "Duna: část třetí",
+      "id": "309188",
+      "soldOut": false
+    },
+    "309189": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309189",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-09T15:40:00",
+      "film": "Duna: část třetí",
+      "id": "309189",
+      "soldOut": false
+    },
+    "309190": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309190",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-09T19:00:00",
+      "film": "Duna: část třetí",
+      "id": "309190",
+      "soldOut": false
+    },
+    "309191": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309191",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-09T22:20:00",
+      "film": "Duna: část třetí",
+      "id": "309191",
+      "soldOut": false
+    },
+    "309192": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309192",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-10T09:00:00",
+      "film": "Duna: část třetí",
+      "id": "309192",
+      "soldOut": false
+    },
+    "309193": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309193",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-10T12:20:00",
+      "film": "Duna: část třetí",
+      "id": "309193",
+      "soldOut": false
+    },
+    "309194": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309194",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-10T15:40:00",
+      "film": "Duna: část třetí",
+      "id": "309194",
+      "soldOut": false
+    },
+    "309195": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309195",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-10T19:00:00",
+      "film": "Duna: část třetí",
+      "id": "309195",
+      "soldOut": false
+    },
+    "309196": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309196",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-10T22:20:00",
+      "film": "Duna: část třetí",
+      "id": "309196",
+      "soldOut": false
+    },
+    "309197": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309197",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-11T12:00:00",
+      "film": "Duna: část třetí",
+      "id": "309197",
+      "soldOut": false
+    },
+    "309198": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309198",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-11T15:10:00",
+      "film": "Duna: část třetí",
+      "id": "309198",
+      "soldOut": false
+    },
+    "309199": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309199",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-11T18:20:00",
+      "film": "Duna: část třetí",
+      "id": "309199",
+      "soldOut": false
+    },
+    "309200": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309200",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-11T21:30:00",
+      "film": "Duna: část třetí",
+      "id": "309200",
+      "soldOut": false
+    },
+    "309201": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309201",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-12T12:00:00",
+      "film": "Duna: část třetí",
+      "id": "309201",
+      "soldOut": false
+    },
+    "309202": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309202",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-12T15:10:00",
+      "film": "Duna: část třetí",
+      "id": "309202",
+      "soldOut": false
+    },
+    "309203": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309203",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-12T18:20:00",
+      "film": "Duna: část třetí",
+      "id": "309203",
+      "soldOut": false
+    },
+    "309204": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309204",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-12T21:30:00",
+      "film": "Duna: část třetí",
+      "id": "309204",
+      "soldOut": false
+    },
+    "309205": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309205",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-13T12:00:00",
+      "film": "Duna: část třetí",
+      "id": "309205",
+      "soldOut": false
+    },
+    "309206": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309206",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-13T15:10:00",
+      "film": "Duna: část třetí",
+      "id": "309206",
+      "soldOut": false
+    },
+    "309207": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309207",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-13T18:20:00",
+      "film": "Duna: část třetí",
+      "id": "309207",
+      "soldOut": false
+    },
+    "309208": {
+      "auditorium": "IMAX VOLVO",
+      "booking": "https://tickets.cinemacity.cz/order/309208",
+      "cinema": "Cinema City Flora (Prague)",
+      "datetime": "2027-01-13T21:30:00",
+      "film": "Duna: část třetí",
+      "id": "309208",
+      "soldOut": false
     }
   }
 }
